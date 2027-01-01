@@ -1,4 +1,23 @@
 {
   "schema": 1,
-  "platforms": {}
+  "platforms": {
+    "android-tv": {
+      "version": "0.0.1",
+      "notes": "First release of the Rust version: Android TV (arm64) and LG webOS.",
+      "abis": {
+        "arm64-v8a": {
+          "url": "https://github.com/rao-2005/FantasyFlix-rust-releases/releases/download/android-tv-v0.0.1/FantasyFlix-android-tv-0.0.1-arm64-v8a.apk",
+          "sizeBytes": 49710638,
+          "sha256": "7e81aaa1ca0d1589876298331a78cddde3857212c4956696fe2a656c180458c9"
+        }
+      }
+    },
+    "webos": {
+      "version": "0.0.1",
+      "notes": "First release of the Rust version: Android TV (arm64) and LG webOS.",
+      "url": "https://github.com/rao-2005/FantasyFlix-rust-releases/releases/download/webos-v0.0.1/FantasyFlix-webos-0.0.1.ipk",
+      "sizeBytes": 3777866,
+      "sha256": "53ea0e9348b40254e6a6ace41c9cc803a4605d83d9d2266f01ac6cd6184f08e2"
+    }
+  }
 }
